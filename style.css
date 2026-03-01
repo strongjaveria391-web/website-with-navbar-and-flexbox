@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #222;
+    color: white;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: #00bcd4;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 80px 50px;
+    background-color: #f4f4f4;
+}
+
+.hero-text{
+    max-width: 500px;
+}
+
+.hero-text h1{
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero-text p{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.hero-text button{
+    padding: 10px 20px;
+    border: none;
+    background-color: #00bcd4;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-text button:hover{
+    background-color: #0097a7;
+}
+
+.hero-image img{
+    width: 300px;
+    border-radius: 10px;
+}
+
+.about{
+    padding: 60px 50px;
+    text-align: center;
+}
+
+.about h2{
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.projects{
+    padding: 60px 50px;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+.projects h2{
+    margin-bottom: 40px;
+    font-size: 30px;
+}
+
+.project-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.project-card{
+    width: 250px;
+    height: 150px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.project-card:hover{
+    transform: translateY(-10px);
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: #222;
+    color: white;
+}
